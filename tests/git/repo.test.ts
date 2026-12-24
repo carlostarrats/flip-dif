@@ -2,7 +2,7 @@ import { describe, it, expect, beforeEach } from "vitest";
 import { mkdtempSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
-import simpleGit from "simple-git";
+import { simpleGit } from "simple-git";
 import { isGitRepo, head } from "../../src/git/repo.js";
 
 let CWD: string;

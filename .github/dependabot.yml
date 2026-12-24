@@ -1,0 +1,15 @@
+# Security fixes only, batched into one PR per run.
+# open-pull-requests-limit: 0 turns off routine version-update PRs;
+# security updates still open, grouped by the security-fixes group.
+version: 2
+updates:
+  - package-ecosystem: "npm"
+    directory: "/"
+    schedule:
+      interval: "weekly"
+    open-pull-requests-limit: 0
+    groups:
+      security-fixes:
+        applies-to: security-updates
+        patterns:
+          - "*"
