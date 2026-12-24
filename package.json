@@ -20,7 +20,7 @@
   },
   "engines": { "node": ">=20" },
   "dependencies": {
-    "puppeteer": "^23.0.0",
+    "puppeteer": "^26.3.0",
     "pixelmatch": "^6.0.0",
     "pngjs": "^7.0.0",
     "simple-git": "^3.25.0",
