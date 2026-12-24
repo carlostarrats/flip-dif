@@ -17,7 +17,7 @@ import { mkdtempSync, writeFileSync, mkdirSync, existsSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join, resolve } from "node:path";
 import type { AddressInfo } from "node:net";
-import simpleGit from "simple-git";
+import { simpleGit } from "simple-git";
 import { hashCwd } from "../../src/storage/paths.js";
 import { isRunning, spawnDaemon, stopDaemon } from "../../src/daemon/lifecycle.js";
 import { sendRpc } from "../../src/ipc/client.js";

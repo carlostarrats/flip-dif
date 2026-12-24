@@ -2,7 +2,9 @@
   "name": "flip",
   "version": "0.1.0",
   "type": "module",
-  "bin": { "flip": "./bin/flip.mjs" },
+  "bin": {
+    "flip": "./bin/flip.mjs"
+  },
   "scripts": {
     "build": "tsc -p . && node scripts/copy-public.mjs",
     "dev": "tsc -p . --watch",
@@ -18,21 +20,23 @@
     "lint": "eslint src tests",
     "format": "prettier --write src tests"
   },
-  "engines": { "node": ">=20" },
+  "engines": {
+    "node": ">=22.12"
+  },
   "dependencies": {
-    "puppeteer": "^23.0.0",
+    "chokidar": "^3.6.0",
     "pixelmatch": "^6.0.0",
     "pngjs": "^7.0.0",
-    "simple-git": "^3.25.0",
-    "chokidar": "^3.6.0"
+    "puppeteer": "^26.3.0",
+    "simple-git": "^4.3.0"
   },
   "devDependencies": {
-    "typescript": "^5.6.0",
-    "vitest": "^2.1.0",
     "@types/node": "^20.0.0",
     "@types/pixelmatch": "^5.2.6",
     "@types/pngjs": "^6.0.5",
     "eslint": "^9.0.0",
-    "prettier": "^3.3.0"
+    "prettier": "^3.3.0",
+    "typescript": "^5.6.0",
+    "vitest": "^4.1.12"
   }
 }

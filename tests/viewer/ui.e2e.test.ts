@@ -28,7 +28,7 @@ import { tmpdir } from "node:os";
 import { join, resolve } from "node:path";
 import type { AddressInfo } from "node:net";
 import { createHash } from "node:crypto";
-import simpleGit from "simple-git";
+import { simpleGit } from "simple-git";
 import { PNG } from "pngjs";
 import { hashCwd } from "../../src/storage/paths.js";
 import { isRunning, spawnDaemon, stopDaemon } from "../../src/daemon/lifecycle.js";

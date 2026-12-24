@@ -96,7 +96,7 @@ One TypeScript package. Pure local.
 
 ```
 +----------------------------------------+
-| flip CLI (TypeScript, Node 20+)        |
+| flip CLI (TypeScript, Node 22.12+)     |
 | - Argument parser, command dispatch    |
 +----------------------------------------+
                  |

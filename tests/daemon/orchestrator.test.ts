@@ -2,7 +2,7 @@ import { describe, it, expect, beforeEach } from "vitest";
 import { mkdtempSync, writeFileSync, mkdirSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
-import simpleGit, { type SimpleGit } from "simple-git";
+import { simpleGit, type SimpleGit } from "simple-git";
 import { PNG } from "pngjs";
 import { snapCommit, type Capturer } from "../../src/daemon/orchestrator.js";
 import { listSnapshots } from "../../src/storage/snapshots.js";
